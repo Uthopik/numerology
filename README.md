@@ -2,7 +2,7 @@
   <img src="img/Base9.png" alt="Captura centrada" width="1000">
 </p>
 
-**[Español](https://github.com/Uthopik/astronex-python-3)**
+**[Español](https://github.com/Uthopik/numerology/blob/main/README-ES.md)**
 
 # numerology
 Numerology resources in **Base 9** and **Base 22.**
