@@ -9,7 +9,7 @@ Numerology resources in **Base 9** and **Base 22.**
 
 # AppImage version of Base 9
 - Only **Base9.ods** to use with a **Spreadsheet Program** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.ods)**
-- **Base9-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9-x86_64.AppImage)** (Includes **Base9.ods+Gnumeric** as spreadsheet program)
+- **Base9-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9-x86_64.AppImage)** (Includes **Base9.ods+Gnumeric** as **Spreadsheet Program**)
 - Right-click the **AppImage** file and grant permission via the **‘Permissions’** menu. Alternatively, in the terminal, grant permission using:
 
 ```bash
@@ -17,7 +17,7 @@ chmod +x ./Base9-x86_64.AppImage
 ```
 # AppImage version of Base 22
 - Only **Base22.ods** to use with a **Spreadsheet Program** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.ods)**
-- **Base22-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)** (Includes **Base22.ods+Gnumeric** as spreadsheet program)
+- **Base22-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)** (Includes **Base22.ods+Gnumeric** as **Spreadsheet Program**)
 - Right-click the **AppImage** file and grant permission via the **‘Permissions’** menu. Alternatively, in the terminal, grant permission using:
 
 ```bash
