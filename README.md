@@ -1,2 +1,28 @@
 # numerology
 Base 9 numerology, Base 22 numerology
+<p align="center">
+  <img src="share/oroboros2.png" alt="Captura centrada" width="1000">
+</p>
+
+# numerology
+Numerology resources in **Base 9** and **Base 22.**
+
+# AppImage version of Base 9
+- **Oroboros-v20260924-x86_64.AppImage** **[Download](https://github.com/Uthopik/oroboros-astrology/releases/download/v20260924/Oroboros-v20260924-x86_64.AppImage)**
+- Right-click the **AppImage** file and grant permission via the **‘Permissions’** menu. Alternatively, in the terminal, grant permission using:
+
+```bash
+chmod +x ./Oroboros-v20260924-x86_64.AppImage
+```
+
+# Other interesting astrology programs
+
+- **Astronex v2.1 python 3 version.** **[Here](https://uthopik.github.io/astronex)**
+- **Morinus v8.2** **[Here](https://github.com/Uthopik/morinus-astrology)**
+- **Openastro v1.2** **[Here](https://github.com/Uthopik/openastro-astrology)**
+- **Maitreya v8.2** **[Here](https://github.com/Uthopik/maitreya-astrology)**
+- **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
+
+<p align="center">
+  <img src="share/oroboros3.png" alt="Captura centrada" width="800">
+</p>
