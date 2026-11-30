@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="share/oroboros2.png" alt="Captura centrada" width="1000">
+  <img src="img/Base9.png" alt="Captura centrada" width="1000">
 </p>
 
 # numerology
@@ -30,5 +30,5 @@ chmod +x ./Base22-x86_64.AppImage
 - **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
 
 <p align="center">
-  <img src="share/oroboros3.png" alt="Captura centrada" width="800">
+  <img src="img/Base22.png" alt="Captura centrada" width="800">
 </p>
