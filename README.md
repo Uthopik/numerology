@@ -6,11 +6,11 @@
 Numerology resources in **Base 9** and **Base 22.**
 
 # AppImage version of Base 9
-- **Oroboros-v20260924-x86_64.AppImage** **[Download](https://github.com/Uthopik/oroboros-astrology/releases/download/v20260924/Oroboros-v20260924-x86_64.AppImage)**
+- **Base9-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9-x86_64.AppImage)**
 - Right-click the **AppImage** file and grant permission via the **‘Permissions’** menu. Alternatively, in the terminal, grant permission using:
 
 ```bash
-chmod +x ./Oroboros-v20260924-x86_64.AppImage
+chmod +x ./Base9-x86_64.AppImage
 ```
 
 # Other interesting astrology programs
