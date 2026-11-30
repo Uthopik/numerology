@@ -1,5 +1,3 @@
-# numerology
-Base 9 numerology, Base 22 numerology
 <p align="center">
   <img src="share/oroboros2.png" alt="Captura centrada" width="1000">
 </p>
