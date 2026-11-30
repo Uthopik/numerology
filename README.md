@@ -12,6 +12,13 @@ Numerology resources in **Base 9** and **Base 22.**
 ```bash
 chmod +x ./Base9-x86_64.AppImage
 ```
+# AppImage version of Base 22
+- **Base22-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)**
+- Right-click the **AppImage** file and grant permission via the **‘Permissions’** menu. Alternatively, in the terminal, grant permission using:
+
+```bash
+chmod +x ./Base22-x86_64.AppImage
+```
 
 # Other interesting astrology programs
 
