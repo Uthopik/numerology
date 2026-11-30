@@ -9,7 +9,7 @@ Recursos de numerología en **Base 9** y **Base 22.**
 
 # Versión en AppImage de Base 9
 - Solo **Base9.ods** para usar con un **Programa de Hoja de Cálculo** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.ods)**
-- **Base9-x86_64.AppImage** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9-x86_64.AppImage)**
+- **Base9-x86_64.AppImage** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9-x86_64.AppImage)** (Incluye **Base9.ods+Gnumeric** como programa de **Hoja de Cálculo**)
 - En **Linux**, haga click derecho en el archivo **AppImage** y concédale permiso en el apartado de **‘Permisos’.** También puede dar permiso por terminal con este comando:
 
 ```bash
@@ -17,7 +17,7 @@ chmod +x ./Base9-x86_64.AppImage
 ```
 # Versión en AppImage de Base 22
 - Solo **Base22.ods** para usar con un **Programa de Hoja de Cálculo** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.ods)**
-- **Base22-x86_64.AppImage** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)**
+- **Base22-x86_64.AppImage** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)** (Incluye **Base22.ods+Gnumeric** como programa de **Hoja de Cálculo**)
 - En **Linux**, haga click derecho en el archivo **AppImage** y concédale permiso en el apartado de **‘Permisos’.** También puede dar permiso por terminal con este comando:
 
 ```bash
