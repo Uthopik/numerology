@@ -26,6 +26,9 @@ chmod +x ./Base9-x86_64.AppImage
 ```bash
 chmod +x ./Base22-x86_64.AppImage
 ```
+# Windows version of Base 22
+- **Base22.exe** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.exe)**
+
 
 # Other interesting astrology programs
 
