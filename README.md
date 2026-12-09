@@ -15,6 +15,9 @@ Numerology resources in **Base 9** and **Base 22.**
 ```bash
 chmod +x ./Base9-x86_64.AppImage
 ```
+# Linux binary of Base 22
+- **Base22** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22)**
+
 # AppImage version of Base 22
 - Only **Base22.ods** to use with a **Spreadsheet Program** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.ods)**
 - **Base22-x86_64.AppImage** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22-x86_64.AppImage)** (Includes **Base22.ods+Gnumeric** as **Spreadsheet Program**)
