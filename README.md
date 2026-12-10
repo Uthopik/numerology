@@ -4,25 +4,25 @@
 
 **[Español](https://github.com/Uthopik/numerology/blob/main/README-ES.md)**
 
-# numerology
+# Numerology
 Numerology resources in **Base 9** and **Base 22.**
 
-# Linux binary of Base 9
+## Linux binary of Base 9
 - **Base9** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9)**
 
-# Spreadsheet of Base 9
+## Spreadsheet of Base 9
 - Only **Base9.ods** to use with a **Spreadsheet Program** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.ods)**
 
-# Windows version of Base 9
+## Windows version of Base 9
 - **Base9.exe** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.exe)**
 
-# Linux binary of Base 22
+## Linux binary of Base 22
 - **Base22** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22)**
 
-# Spreadsheet of Base 22
+## Spreadsheet of Base 22
 - Only **Base22.ods** to use with a **Spreadsheet Program** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.ods)**
 
-# Windows version of Base 22
+## Windows version of Base 22
 - **Base22.exe** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.exe)**
 
 
