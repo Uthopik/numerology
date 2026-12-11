@@ -19,6 +19,9 @@ Numerology resources in **Base 9** and **Base 22.**
 ## Windows version of Base 9
 - **Base9.exe** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.exe)**
 
+## Android version of Base 9
+- **Base9.apk** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9.apk)**
+
 ## Linux binary of Base 22
 - **Base22** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22)**
 
@@ -30,6 +33,9 @@ Numerology resources in **Base 9** and **Base 22.**
 
 ## Windows version of Base 22
 - **Base22.exe** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.exe)**
+
+## Android version of Base 22
+- **Base22.apk** **[Download](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.apk)**
 
 
 # Other interesting astrology programs
