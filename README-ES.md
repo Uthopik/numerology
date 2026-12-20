@@ -37,6 +37,19 @@ Recursos de numerología en **Base 9** y **Base 22.**
 ## Versión Android de  Base 22
 - **Base22.apk** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base22.apk)**
 
+## Binario Linux del Triángulo Divino
+- **Triangl3** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Triangl3)**
+
+## Versión AppImage del Triángulo Divino
+- **Triangl3-x86_64.AppImage** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Triangl3-x86_64.AppImage)**
+
+## Versión Windows del Triángulo Divino
+- **Triangl3.exe** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Triangl3.exe)**
+
+## Versión Android del Triángulo Divino
+- **Triangl3.apk** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Triangl3.apk)**
+
+
 # Otros programas de astrología interesantes
 
 - **Astronex v2.1 python 3 version.** **[Aquí](https://uthopik.github.io/astronex)**
