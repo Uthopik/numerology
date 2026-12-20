@@ -5,7 +5,7 @@
 **[English](https://github.com/Uthopik/numerology)**
 
 # Numerología
-Recursos de numerología en **Base 9** y **Base 22.**
+Recursos de numerología en **Base 9**, **Base 22** y **Triángulo Divino.**
 
 ## Binario Linux de  Base 9
 - **Base9** **[Descarga](https://github.com/Uthopik/numerology/releases/download/v1.0/Base9)**
